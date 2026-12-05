@@ -113,12 +113,3 @@ There is a growing need for efficient text summarization, particularly in scenar
 •	Usage: Summarization can assist in extracting critical information from patient histories for quick and accurate decision-making.
 
 
-## Author
-
-- [@saiabhiramjaini](https://github.com/saiabhiramjaini)
-- **Repositories :**
-[https://github.com/saiabhiramjaini/Multiple-Document-summarization-and-chatbot-using-LLAMA2](https://github.com/saiabhiramjaini/Multiple-Document-summarization-and-chatbot-using-LLAMA2)
-
-## Feedback 
-
-If you have any feedback, please reach out me at abhiramjaini28@gmail.com
